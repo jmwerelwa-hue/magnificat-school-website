@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Magnificat Secondary School</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="brand-wrap">
+        <img src="images/badge.png" alt="Magnificat Badge" class="school-badge">
+        <div class="logo">
+          MAGNIFICAT SECONDARY SCHOOL
+          <span>"Striving for Brighter Future" | NECTA S2180</span>
+        </div>
+      </a>
+      <button class="menu-btn" onclick="toggleMenu()">☰ Menu</button>
+      <nav>
+        <ul id="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About & Admin</a></li>
+          <li><a href="academics.html">O-Level Academics</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="gallery.html">Campus Gallery</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="section-title">
+      <h2>Visit or Contact Our School</h2>
+      <p>Parents and guardians are warmly welcome to visit our Sanya Juu campus</p>
+    </div>
+
+    <div class="grid-2" style="align-items: start;">
+      <div class="card">
+        <h3>Official School Contacts</h3>
+        <p style="margin:12px 0;"><strong>Location:</strong> Gararagua Ward, Sanya Juu, Siha District, Kilimanjaro Region (~37 km from Moshi Town)</p>
+        <p style="margin:12px 0;"><strong>General / School Line:</strong> +255 792 83 98 73 / +255 783 414 724</p>
+        <p style="margin:12px 0;"><strong>Admissions Office:</strong> +255 769 957 583</p>
+        <p style="margin:12px 0;"><strong>Email:</strong> info@magnificat.sc.tz | admissions@magnificat.sc.tz</p>
+        <p style="margin:12px 0;"><strong>Office Hours:</strong> Monday – Friday, 8:00 AM – 4:00 PM</p>
+        <p style="margin:12px 0;"><strong>Official Website:</strong> <a href="https://magnificat.sc.tz" target="_blank">magnificat.sc.tz</a></p>
+
+        <hr style="border:none; border-top:1px solid #e5e7eb; margin:18px 0;">
+        <h4 style="margin-bottom:10px; color:#111827;">Connect With Us on Social Media</h4>
+        <div class="social-row">
+          <a href="https://facebook.com" target="_blank" class="social-btn" title="Facebook">f</a>
+          <a href="https://twitter.com" target="_blank" class="social-btn" title="X / Twitter">𝕏</a>
+          <a href="https://instagram.com" target="_blank" class="social-btn" title="Instagram">📷</a>
+          <a href="https://youtube.com" target="_blank" class="social-btn" title="YouTube">▶</a>
+        </div>
+        <p style="font-size:0.9rem; color:#4b5563;">Follow us for school news, academic announcements, and student life updates.</p>
+      </div>
+
+      <div class="form-box">
+        <h3 style="color:var(--navy); margin-bottom:15px;">Send a Quick Message</h3>
+        <form onsubmit="handleFormSubmit(event, 'contact-msg')">
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" required placeholder="Parent or Student Name">
+          </div>
+          <div class="form-group">
+            <label>Phone or Email</label>
+            <input type="text" required placeholder="How should we reach you?">
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea rows="4" required placeholder="Ask about fees, visiting hours, or Form I entry..."></textarea>
+          </div>
+          <button type="submit" class="btn" style="width:100%;">Send Message</button>
+        </form>
+        <div class="alert-success" id="contact-msg">
+          Message noted! For immediate assistance, please call +255 792 83 98 73 or +255 769 957 583.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Official Style Footer with Social Media -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="footer-brand">Magnificat Secondary School</div>
+        <p>Empowering students with quality education rooted in Catholic values since our founding.</p>
+        <p> Sanya Juu, Siha – Kilimanjaro, Tanzania</p>
+        <p>+255 792 83 98 73</p>
+        <p> info@magnificat.sc.tz</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="admissions.html">Admission</a></li>
+          <li><a href="academics.html">Academic</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Programs</h4>
+        <ul class="footer-links">
+          <li><a href="admissions.html">Form I Admission</a></li>
+          <li><a href="academics.html">O-Level Subjects (F1–F4)</a></li>
+          <li><a href="academics.html">Pre-Form One Course</a></li>
+          <li><a href="gallery.html">Campus &amp; Labs</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Connect With Us</h4>
+        <div class="social-row">
+          <a href="https://facebook.com" target="_blank" class="social-btn" title="Facebook">f</a>
+          <a href="https://twitter.com" target="_blank" class="social-btn" title="X / Twitter">𝕏</a>
+          <a href="https://instagram.com" target="_blank" class="social-btn" title="Instagram">📷</a>
+          <a href="https://youtube.com" target="_blank" class="social-btn" title="YouTube">▶</a>
+        </div>
+        <p>Follow us for the latest updates, events, and student achievements.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 Magnificat Secondary School — "Striving for Brighter Future". All Rights Reserved.</div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

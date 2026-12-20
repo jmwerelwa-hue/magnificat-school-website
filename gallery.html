@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Gallery | Magnificat Secondary School</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="brand-wrap">
+        <img src="images/badge.png" alt="Magnificat Badge" class="school-badge">
+        <div class="logo">
+          MAGNIFICAT SECONDARY SCHOOL
+          <span>"Striving for Brighter Future" | NECTA S2180</span>
+        </div>
+      </a>
+      <button class="menu-btn" onclick="toggleMenu()">☰ Menu</button>
+      <nav>
+        <ul id="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About & Admin</a></li>
+          <li><a href="academics.html">O-Level Academics</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="gallery.html" class="active">Campus Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="section-title">
+      <h2>Our School Buildings & Facilities</h2>
+      <p>Explore the modern infrastructure and serene campus environment at Magnificat Secondary School</p>
+    </div>
+
+    <div class="filter-bar">
+      <button class="filter-btn active" onclick="filterGallery('all', this)">All Facilities (11)</button>
+      <button class="filter-btn" onclick="filterGallery('buildings', this)">Buildings & Grounds</button>
+      <button class="filter-btn" onclick="filterGallery('academics', this)">Labs & Library</button>
+      <button class="filter-btn" onclick="filterGallery('spiritual', this)">Chapel & Spiritual Life</button>
+      <button class="filter-btn" onclick="filterGallery('practical', this)">Shamba Darasa</button>
+    </div>
+
+    <div class="grid-3">
+      <!-- Buildings & Grounds -->
+      <div class="card gallery-item" data-category="buildings">
+        <img src="images/Maingate.png" alt="Magnificat Main Gate">
+        <h3>School Main Gate</h3>
+        <p>The welcoming entrance to Magnificat Secondary School in Gararagua Ward, Sanya Juu.</p>
+      </div>
+
+      <div class="card gallery-item" data-category="buildings">
+        <img src="images/admin-block.png" alt="Magnificat Administration Block">
+        <h3>Administration Block</h3>
+        <p>Houses the Headmistress's office, Academic Office, Bursar, and O-Level leadership.</p>
+      </div>
+
+      <div class="card gallery-item" data-category="buildings">
+        <img src="images/sorroundings.png" alt="School Campus Surroundings">
+        <h3>Green Campus Surroundings</h3>
+        <p>Clean, peaceful learning environment on the cool slopes of Mount Kilimanjaro.</p>
+      </div>
+
+      <div class="card gallery-item" data-category="buildings">
+        <img src="images/wall of honour.png" alt="Wall of Honour">
+        <h3>Wall of Honour</h3>
+        <p>Celebrating outstanding academic achievements and top NECTA performers.</p>
+      </div>
+
+      <!-- Labs & Library -->
+      <div class="card gallery-item" data-category="academics">
+        <img src="images/laboratory session.png" alt="Science Laboratory Session">
+        <h3>Science Laboratory Practicals</h3>
+        <p>Students conducting hands-on Physics, Chemistry, and Biology experiments.</p>
+      </div>
+
+      <div class="card gallery-item" data-category="academics">
+        <img src="images/computerlab sessions.png" alt="Computer Lab Session">
+        <h3>Computer & ICT Lab</h3>
+        <p>Practical computer sessions equipping Form I–IV students with digital literacy.</p>
+      </div>
+
+      <div class="card gallery-item" data-category="academics">
+        <img src="images/school library.png" alt="School Library">
+        <h3>School Library</h3>
+        <p>Well-stocked reading space supporting research, revision, and private study.</p>
+      </div>
+
+      <!-- Spiritual Life -->
+      <div class="card gallery-item" data-category="spiritual">
+        <img src="images/church.png" alt="School Chapel">
+        <h3>School Chapel</h3>
+        <p>Dedicated sanctuary for Holy Mass, daily prayers, and spiritual growth.</p>
+      </div>
+
+      <div class="card gallery-item" data-category="spiritual">
+        <img src="images/chapel session.png" alt="Students in Chapel Session">
+        <h3>Chapel & Moral Formation</h3>
+        <p>Guided by the Congregation of Holy Spirit Sisters to nurture strong moral character.</p>
+      </div>
+
+      <div class="card gallery-item" data-category="spiritual">
+        <img src="images/Grotto.png" alt="Marian Grotto">
+        <h3>The Grotto</h3>
+        <p>A peaceful prayer garden on campus for quiet reflection and devotion.</p>
+      </div>
+
+      <!-- Practical Agriculture -->
+      <div class="card gallery-item" data-category="practical">
+        <img src="images/shamba darasa.png" alt="Shamba Darasa">
+        <h3>Shamba Darasa (Demonstration Farm)</h3>
+        <p>Hands-on agricultural education teaching self-reliance and practical farming skills.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-bottom" style="border:none; margin:0;">&copy; 2026 Magnificat Secondary School | Sanya Juu, Kilimanjaro</div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
